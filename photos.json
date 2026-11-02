@@ -177,6 +177,11 @@
       ]
     }
   },
+  "Mlf LsQty2": {
+    "main": [
+      "1.webp"
+    ]
+  },
   "_comment3s.3": "Qty3",
   "All cars of LsQty3": {
     "main": [
@@ -216,6 +221,33 @@
         "6.webp",
         "7.webp",
         "8.webp"
+      ]
+    }
+  },
+  "Mlf LsQty3": {
+    "main": [
+      "1.webp",
+      "2.webp",
+      "3.webp",
+      "4.webp"
+    ],
+    "info": {
+      "1": [
+        "1.webp",
+        "2.webp",
+        "5.webp",
+        "6.webp",
+        "7.webp"
+      ],
+      "3": [
+        "1.webp",
+        "2.webp",
+        "3.webp",
+        "4.webp"
+      ],
+      "4": [
+        "1.webp",
+        "2.webp"
       ]
     }
   },
@@ -261,6 +293,40 @@
       "10.webp",
       "11.webp",
       "12.webp"
+    ]
+  },
+  "Mlf LsQty4": {
+    "main": [
+      "1.webp",
+      "2.webp",
+      "3.webp",
+      "4.webp",
+      "5.webp",
+      "6.webp",
+      "7.webp",
+      "8.webp",
+      "9.webp",
+      "10.webp",
+      "11.webp",
+      "12.webp",
+      "13.webp",
+      "14.webp",
+      "15.webp",
+      "16.webp",
+      "17.webp",
+      "18.webp",
+      "19.webp",
+      "20.webp",
+      "21.webp",
+      "22.webp",
+      "23.webp",
+      "24.webp",
+      "25.webp",
+      "26.webp",
+      "27.webp",
+      "28.webp",
+      "29.webp",
+      "30.webp"
     ]
   },
   "_comment3s.5": "Qty5",
@@ -310,10 +376,30 @@
       ]
     }
   },
+  "Mlf LsQty5": {
+    "main": [
+      "1.webp",
+      "2.webp",
+      "3.webp",
+      "4.webp",
+      "5.webp",
+      "6.webp",
+      "7.webp",
+      "8.webp",
+      "9.webp",
+      "10.webp",
+      "11.webp",
+      "12.webp",
+      "13.webp",
+      "14.webp",
+      "15.webp"
+    ]
+  },
   "Siarhei Kazakevich LsQty5": {
     "main": [
       "1.webp",
-      "2.webp"
+      "2.webp",
+      "3.webp"
     ],
     "info": {
       "1": [
@@ -338,6 +424,14 @@
         "7.webp",
         "8.webp",
         "9.webp"
+      ],
+      "3": [
+        "1.webp",
+        "2.webp",
+        "3.webp",
+        "4.webp",
+        "5.webp",
+        "6.webp"
       ]
     }
   },
@@ -386,6 +480,22 @@
         "12.webp"
       ]
     }
+  },
+  "Mlf LsQty6": {
+    "main": [
+      "1.webp",
+      "2.webp",
+      "3.webp",
+      "4.webp",
+      "5.webp",
+      "6.webp",
+      "7.webp",
+      "8.webp",
+      "9.webp",
+      "10.webp",
+      "11.webp",
+      "12.webp"
+    ]
   },
   "_comment3s.7": "Qty7",
   "All cars of LsQty7": {
@@ -462,7 +572,8 @@
       "16.webp",
       "17.webp",
       "18.webp",
-      "19.webp"
+      "19.webp",
+      "20.webp"
     ]
   },
   "Siarhei Kazakevich LsQty7": {
@@ -556,7 +667,8 @@
     "main": [
       "1.webp",
       "2.webp",
-      "3.webp"
+      "3.webp",
+      "4.webp"
     ],
     "info": {
       "1": [
@@ -599,6 +711,19 @@
         "10.webp",
         "11.webp",
         "12.webp"
+      ],
+      "4": [
+        "1.webp",
+        "2.webp",
+        "3.webp",
+        "4.webp",
+        "5.webp",
+        "6.webp",
+        "7.webp",
+        "8.webp",
+        "9.webp",
+        "10.webp",
+        "11.webp"
       ]
     }
   },
@@ -689,7 +814,8 @@
       "10.webp",
       "11.webp",
       "12.webp",
-      "13.webp"
+      "13.webp",
+      "14.webp"
     ]
   },
   "_comment3s.10": "Qty10",
